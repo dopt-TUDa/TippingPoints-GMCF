@@ -41,8 +41,8 @@ class ProblemType(Enum):
 DEFAULT_FILE = None
 DEFAULT_TIMESTEPS = 1
 DEFAULT_PROBLEM_TYPE = ProblemType.PRIMAL
-DEFAULT_LEADER_CONSTRAINT = LeaderConstraint.ONLY_DESIGN_BOILER
-DEFAULT_FOLLOWER_CONSTRAINT = FollowerConstraint.NO_BOILER
+DEFAULT_LEADER_CONSTRAINT = LeaderConstraint.ALL_DESIGN
+DEFAULT_FOLLOWER_CONSTRAINT = FollowerConstraint.SPARSITY
 DEFAULT_NORM = Norm.LINF
 
 ''' print usage information '''
@@ -54,8 +54,8 @@ def printUsage():
    print("  -t, --timesteps <int>    number of timesteps (default: 1)")
    print("  -T, --timelimit <int>    time limit in seconds (default: no limit)")
    print("  -p, --problem <type>     problem type (default: primal)")
-   print("  -L, --Leader <cons>      leader constraint (default: boiler)")
-   print("  -F, --Follower <cons>    follower constraint (default: boiler)")
+   print("  -L, --Leader <cons>      leader constraint (default: alldesign)")
+   print("  -F, --Follower <cons>    follower constraint (default: sparsity)")
    print("  -n, --norm <norm>        norm for the cost change (default: linf)")
    print("  -l, --solution <file>    initial solution file (default: none)")
    print("  -u, --userplugins <arg>  custom SCIP plugins, pass 'off' to disable (default: on)")

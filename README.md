@@ -80,8 +80,8 @@ python main.py -f <file> [-t <timesteps>] [-T <timelimit>] [-p <problem>] [-L <l
 | `-t`, `--timesteps` | Number of timesteps | `1` |
 | `-T`, `--timelimit` | Time limit in seconds | no limit |
 | `-p`, `--problem` | Problem type | `primal` |
-| `-L`, `--Leader` | Leader constraint | `boiler` |
-| `-F`, `--Follower` | Follower constraint | `boiler` |
+| `-L`, `--Leader` | Leader constraint | `alldesign` |
+| `-F`, `--Follower` | Follower constraint | `sparsity` |
 | `-n`, `--norm` | Norm for the cost change | `linf` |
 | `-l`, `--solution` | Initial solution file | none |
 | `-u`, `--userplugins` | Custom SCIP plugins; pass `off` to disable | on |
